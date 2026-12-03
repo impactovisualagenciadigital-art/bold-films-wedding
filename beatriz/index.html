@@ -9,14 +9,19 @@
 <meta property="og:title" content="Beatriz · Videomaker e Storymaker | Bold Films">
 <meta property="og:description" content="Conteúdo para empresas e stories em tempo real para o seu evento.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://beatriz-videomaker.vercel.app/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --black:#0a0a0a; --ink:#111; --g900:#161616; --g800:#1f1f1f; --g700:#2c2c2c;
-  --g500:#7c7c7c; --g400:#9a9a9a; --g300:#c4c4c4; --g100:#ececea; --white:#fafaf9;
-  --wa:#1faa59; --wa-d:#178a48;
+  --g500:#8a8a8a; --g400:#9a9a9a; --g300:#c4c4c4; --g100:#ececea; --white:#fafaf9;
+  --wa:#15803d; --wa-d:#116b33;
   --sans:"Neue Haas Grotesk Display Pro","Neue Haas Grotesk Text Pro","Inter",Helvetica,Arial,sans-serif;
   --pad:22px; --max:1140px;
 }
@@ -27,7 +32,8 @@ img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
 section{padding:84px 0}
-.light{background:var(--white);color:#3a3a3a}
+.light{background:var(--white);color:#3a3a3a;--g500:#6b6b6b;--g300:#a8a8a8}
+.light .plan.featured,.light .bold-plan,.light .model.dark,.light .way.dark{--g500:#8a8a8a;--g300:#c4c4c4}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--g400)}
 .eyebrow::before{content:"";width:22px;height:1px;background:currentColor}
 .light .eyebrow{color:var(--g500)}
@@ -73,9 +79,10 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;heigh
 .qual p.s{font-size:14px;color:var(--g400);margin-bottom:18px}
 .field{margin-bottom:14px}
 .field label{display:block;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--g500);margin-bottom:6px}
-.field input,.field select{width:100%;height:50px;border-radius:12px;border:1px solid var(--g700);background:var(--black);color:#fff;font:inherit;font-size:16px;padding:0 14px;-webkit-appearance:none;appearance:none}
+.field input,.field select{width:100%;height:50px;border-radius:12px;border:1px solid #666;background:var(--black);color:#fff;font:inherit;font-size:16px;padding:0 14px;-webkit-appearance:none;appearance:none}
 .field select{background-image:linear-gradient(45deg,transparent 50%,#888 50%),linear-gradient(135deg,#888 50%,transparent 50%);background-position:calc(100% - 20px) 22px,calc(100% - 15px) 22px;background-size:5px 5px;background-repeat:no-repeat}
 .field input:focus,.field select:focus{outline:none;border-color:#fff}
+.field input::placeholder{color:#8a8a8a}
 .qual .micro{text-align:center}
 .proof-row{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:40px;padding-top:22px;border-top:1px solid var(--g800);font-size:13px;color:var(--g500)}
 .proof-row b{color:#fff;font-weight:600}
@@ -295,7 +302,9 @@ footer a{color:#fff}
 .brand{display:flex;align-items:center;gap:12px}
 .brand img{height:30px;width:auto}
 .brand span{display:block;font-size:15px;font-weight:700;color:#fff;letter-spacing:-.01em;line-height:1.1}
-.brand small{display:block;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--g500)}
+.brand small{display:block;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--g500);white-space:nowrap}
+.head-cta{white-space:nowrap}
+@media (max-width:440px){.brand small{display:none}}
 .hero-photo{position:relative;border-radius:22px;overflow:hidden;background:#0d0d0d;aspect-ratio:4/5;max-height:640px}
 .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
 .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(10,10,10,.85))}
@@ -548,7 +557,9 @@ document.querySelectorAll('.short, .hfilm').forEach(box=>{
 });
 const hdr=document.getElementById('hdr');
 addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
+const bar=document.querySelector('.wa-bar');
 if('IntersectionObserver' in window){
+  new IntersectionObserver(([en])=>{ bar.style.transform=en.isIntersecting?'translateY(110%)':'translateY(0)'; },{threshold:0}).observe(document.querySelector('.hero-ctas'));
   const io=new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target);} }),{threshold:.1});
   document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 } else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));

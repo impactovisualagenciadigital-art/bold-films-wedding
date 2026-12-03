@@ -9,14 +9,19 @@
 <meta property="og:title" content="Bold Films · Vídeo para imóveis de alto padrão">
 <meta property="og:description" content="O vídeo que faz o imóvel vender mais rápido.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://bold-films-wedding.vercel.app/imoveis/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --black:#0a0a0a; --ink:#111; --g900:#161616; --g800:#1f1f1f; --g700:#2c2c2c;
-  --g500:#7c7c7c; --g400:#9a9a9a; --g300:#c4c4c4; --g100:#ececea; --white:#fafaf9;
-  --wa:#1faa59; --wa-d:#178a48;
+  --g500:#8a8a8a; --g400:#9a9a9a; --g300:#c4c4c4; --g100:#ececea; --white:#fafaf9;
+  --wa:#15803d; --wa-d:#116b33;
   --sans:"Neue Haas Grotesk Display Pro","Neue Haas Grotesk Text Pro","Inter",Helvetica,Arial,sans-serif;
   --pad:22px; --max:1140px;
 }
@@ -27,7 +32,8 @@ img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
 section{padding:84px 0}
-.light{background:var(--white);color:#3a3a3a}
+.light{background:var(--white);color:#3a3a3a;--g500:#6b6b6b;--g300:#a8a8a8}
+.light .plan.featured,.light .bold-plan,.light .model.dark,.light .way.dark{--g500:#8a8a8a;--g300:#c4c4c4}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--g400)}
 .eyebrow::before{content:"";width:22px;height:1px;background:currentColor}
 .light .eyebrow{color:var(--g500)}
@@ -69,13 +75,14 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;heigh
 .hero .lead{color:var(--g300);font-size:18px;margin-bottom:34px}
 .hero-grid{display:grid;gap:36px}
 .qual{background:var(--g900);border:1px solid var(--g800);border-radius:20px;padding:22px}
-.qual h3{font-size:20px;letter-spacing:-.02em;margin-bottom:4px}
+.qual h2{font-size:20px;letter-spacing:-.02em;line-height:1.2;margin:0 0 6px}
 .qual p.s{font-size:14px;color:var(--g400);margin-bottom:18px}
 .field{margin-bottom:14px}
 .field label{display:block;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--g500);margin-bottom:6px}
-.field input,.field select{width:100%;height:50px;border-radius:12px;border:1px solid var(--g700);background:var(--black);color:#fff;font:inherit;font-size:16px;padding:0 14px;-webkit-appearance:none;appearance:none}
+.field input,.field select{width:100%;height:50px;border-radius:12px;border:1px solid #666;background:var(--black);color:#fff;font:inherit;font-size:16px;padding:0 14px;-webkit-appearance:none;appearance:none}
 .field select{background-image:linear-gradient(45deg,transparent 50%,#888 50%),linear-gradient(135deg,#888 50%,transparent 50%);background-position:calc(100% - 20px) 22px,calc(100% - 15px) 22px;background-size:5px 5px;background-repeat:no-repeat}
 .field input:focus,.field select:focus{outline:none;border-color:#fff}
+.field input::placeholder{color:#8a8a8a}
 .qual .micro{text-align:center}
 .proof-row{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:40px;padding-top:22px;border-top:1px solid var(--g800);font-size:13px;color:var(--g500)}
 .proof-row b{color:#fff;font-weight:600}
@@ -384,7 +391,7 @@ fbq('track','PageView');
     </div>
 
     <form class="qual reveal" id="qualForm" novalidate>
-      <h3>Quero um vídeo para o meu imóvel</h3>
+      <h2>Quero um vídeo para o meu imóvel</h2>
       <p class="s">Conte rapidinho quem você é. A conversa continua no WhatsApp.</p>
       <div class="field">
         <label for="f-nome">Seu nome ou imobiliária</label>
@@ -496,30 +503,30 @@ fbq('track','PageView');
       <p class="lead">Vídeos que já produzimos para imóveis e empreendimentos de alto padrão. Toque para assistir.</p>
     </div>
     <div class="pgrid reveal">
-      <figure class="pf big yt" data-id="OMaXLVU2X28" role="button" tabindex="0" aria-label="Assistir vídeo">
-        <img class="yt-thumb" src="https://i.ytimg.com/vi/OMaXLVU2X28/hqdefault.jpg" alt="Produção Bold Films" loading="lazy">
+      <figure class="pf big yt" data-id="OMaXLVU2X28" role="button" tabindex="0" aria-label="Assistir: Showreel de imóveis de alto padrão">
+        <img class="yt-thumb" src="https://i.ytimg.com/vi/OMaXLVU2X28/hqdefault.jpg" alt="Showreel de imóveis de alto padrão" loading="lazy">
         <span class="play"></span>
         <figcaption><b class="yt-title">Showreel Imóveis de Alto Padrão</b><span>Bold Films</span></figcaption>
       </figure>
-      <figure class="pf v yt" data-id="5HmmryI1_9k" role="button" tabindex="0" aria-label="Assistir vídeo">
-        <img class="yt-thumb" src="https://i.ytimg.com/vi/5HmmryI1_9k/oardefault.jpg" alt="Produção Bold Films" loading="lazy">
+      <figure class="pf v yt" data-id="5HmmryI1_9k" role="button" tabindex="0" aria-label="Assistir: Reels do corretor João Neto, RE/MAX Verano">
+        <img class="yt-thumb" src="https://i.ytimg.com/vi/5HmmryI1_9k/oardefault.jpg" alt="Reels do corretor João Neto, RE/MAX Verano" loading="lazy">
         <span class="play"></span>
         <figcaption><b class="yt-title">João Neto, corretor</b><span>RE/MAX Verano · Reels</span></figcaption>
       </figure>
     </div>
     <div class="prow reveal">
-      <figure class="pf yt" data-id="rU5IS2CXXqs" role="button" tabindex="0" aria-label="Assistir vídeo">
-        <img class="yt-thumb" src="https://i.ytimg.com/vi/rU5IS2CXXqs/hqdefault.jpg" alt="Produção Bold Films" loading="lazy">
+      <figure class="pf yt" data-id="rU5IS2CXXqs" role="button" tabindex="0" aria-label="Assistir: Vista Cyrela, Armani/Casa">
+        <img class="yt-thumb" src="https://i.ytimg.com/vi/rU5IS2CXXqs/hqdefault.jpg" alt="Vista Cyrela, Armani/Casa" loading="lazy">
         <span class="play"></span>
         <figcaption><b class="yt-title">Vista Cyrela</b><span>Armani/Casa</span></figcaption>
       </figure>
-      <figure class="pf yt" data-id="MwcUXFRix8U" role="button" tabindex="0" aria-label="Assistir vídeo">
-        <img class="yt-thumb" src="https://i.ytimg.com/vi/MwcUXFRix8U/hqdefault.jpg" alt="Produção Bold Films" loading="lazy">
+      <figure class="pf yt" data-id="MwcUXFRix8U" role="button" tabindex="0" aria-label="Assistir: Sunset Jatobás, Haus Incorporadora">
+        <img class="yt-thumb" src="https://i.ytimg.com/vi/MwcUXFRix8U/hqdefault.jpg" alt="Sunset Jatobás, Haus Incorporadora" loading="lazy">
         <span class="play"></span>
         <figcaption><b class="yt-title">Sunset Jatobás</b><span>Haus Incorporadora</span></figcaption>
       </figure>
-      <figure class="pf yt" data-id="q9qtgY3x0wg" role="button" tabindex="0" aria-label="Assistir vídeo">
-        <img class="yt-thumb" src="https://i.ytimg.com/vi/q9qtgY3x0wg/hqdefault.jpg" alt="Produção Bold Films" loading="lazy">
+      <figure class="pf yt" data-id="q9qtgY3x0wg" role="button" tabindex="0" aria-label="Assistir: Trailer Cyrela">
+        <img class="yt-thumb" src="https://i.ytimg.com/vi/q9qtgY3x0wg/hqdefault.jpg" alt="Trailer Cyrela" loading="lazy">
         <span class="play"></span>
         <figcaption><b class="yt-title">Cyrela</b><span>Trailer</span></figcaption>
       </figure>
@@ -668,7 +675,7 @@ const hdr=document.getElementById('hdr');
 addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
 const bar=document.querySelector('.wa-bar');
 if('IntersectionObserver' in window){
-  new IntersectionObserver(([en])=>{ bar.style.transform=en.isIntersecting?'translateY(110%)':'translateY(0)'; },{threshold:.3}).observe(document.getElementById('qualForm'));
+  new IntersectionObserver(([en])=>{ bar.style.transform=en.isIntersecting?'translateY(110%)':'translateY(0)'; },{threshold:0}).observe(document.getElementById('qualForm'));
   const io=new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target);} }),{threshold:.1});
   document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 } else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
